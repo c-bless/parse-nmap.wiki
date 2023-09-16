@@ -2,7 +2,7 @@
 
 *Parse-nmap* is a tool which parses nmap scan results (only XML) from a file. By using *parse-nmap* it is possible to filter the results by platform or ip. It is also possible 
 to generate a list of the resulting IPs or export the results as a LaTeX table. In this post I will give you some 
-examples to demonstrate the available options of *parse-nmap*. The script is available in my account on [bitbucket.org](https://bitbucket.org/cbless/).
+examples to demonstrate the available options of *parse-nmap*. The script is available in my accounts on [github.com](https://github.com/c-bless/parse-nmap/) or [bitbucket.org](https://bitbucket.org/cbless/).
 
 For the following examples we assume that we run a nmap scan to scan the top rated TCP ports and perform a version scan on these ports. The results will be stored in a file called lab-top-ports.xml (see the first code example).
 ```bash
